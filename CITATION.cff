@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "Boundary regularity, full expansion and rigidity for the logarithmic Laplacian"
+authors:
+  - family-names: "Chekmachev"
+    given-names: "Vadim"
+    orcid: "https://orcid.org/0009-0009-2982-0532"
+version: "1.0"
+date-released: "2026-12-05"
+doi: "10.5281/zenodo.24866050"
+url: "https://doi.org/10.5281/zenodo.24866050"
+license-url: "https://arxiv.org/licenses/nonexclusive-distrib/1.0/license.html"
+message: "When using this paper, cite it by its DOI."
+repository-code: "https://github.com/coelto/boundary-regularity-logarithmic-laplacian"
